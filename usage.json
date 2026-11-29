@@ -8,7 +8,7 @@
   "additionalUsedPercent": 15,
   "codex": {
     "plan": "plus",
-    "fiveHourUsedPercent": 8,
+    "fiveHourUsedPercent": 11,
     "fiveHourResetAt": "2026-11-29T17:34:44+09:00",
     "fiveHourResetText": "11/29 17:34",
     "weeklyUsedPercent": 12,
@@ -24,6 +24,6 @@
     "weeklyResetAt": "2026-12-03T19:59:59+09:00",
     "weeklyResetText": "12/3 19:59"
   },
-  "updatedAt": "2026-11-29 13:11",
-  "updatedText": "11/29 13:11"
+  "updatedAt": "2026-11-29 14:11",
+  "updatedText": "11/29 14:11"
 }
