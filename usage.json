@@ -8,24 +8,22 @@
   "additionalUsedPercent": 15,
   "codex": {
     "plan": "plus",
-    "fiveHourUsedPercent": 0,
-    "fiveHourResetAt": "2026-11-29T17:11:16+09:00",
-    "fiveHourResetText": "11/29 17:11",
-    "weeklyUsedPercent": 10,
+    "fiveHourUsedPercent": 8,
+    "fiveHourResetAt": "2026-11-29T17:34:44+09:00",
+    "fiveHourResetText": "11/29 17:34",
+    "weeklyUsedPercent": 12,
     "weeklyResetAt": "2026-12-03T03:27:23+09:00",
     "weeklyResetText": "12/3 3:27"
   },
   "claude": {
     "plan": "pro",
-    "fiveHourUsedPercent": 10,
-    "fiveHourResetAt": "2026-11-29T07:39:59+09:00",
-    "fiveHourResetText": "11/29 7:39",
-    "weeklyUsedPercent": 46,
+    "fiveHourUsedPercent": 100,
+    "fiveHourResetAt": "2026-11-29T14:59:59+09:00",
+    "fiveHourResetText": "11/29 14:59",
+    "weeklyUsedPercent": 55,
     "weeklyResetAt": "2026-12-03T19:59:59+09:00",
-    "weeklyResetText": "12/3 19:59",
-    "stale": true,
-    "staleSinceText": "11/29 4:11"
+    "weeklyResetText": "12/3 19:59"
   },
-  "updatedAt": "2026-11-29 12:11",
-  "updatedText": "11/29 12:11"
+  "updatedAt": "2026-11-29 13:11",
+  "updatedText": "11/29 13:11"
 }
