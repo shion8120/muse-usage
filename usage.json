@@ -1,7 +1,7 @@
 {
   "plan": "Free",
-  "weeklyUsedPercent": 0,
-  "weeklyRemainingPercent": 100,
+  "weeklyUsedPercent": 1,
+  "weeklyRemainingPercent": 99,
   "resetAt": "2026-12-08T04:19:00+09:00",
   "resetText": "12/8 4:19",
   "additionalTokensLeft": "4.1B",
@@ -21,9 +21,9 @@
     "fiveHourResetAt": null,
     "fiveHourResetText": "-",
     "weeklyUsedPercent": 80,
-    "weeklyResetAt": "2026-12-03T20:00:00+09:00",
-    "weeklyResetText": "12/3 20:00"
+    "weeklyResetAt": "2026-12-03T19:59:59+09:00",
+    "weeklyResetText": "12/3 19:59"
   },
-  "updatedAt": "2026-12-01 05:11",
-  "updatedText": "12/1 05:11"
+  "updatedAt": "2026-12-01 06:11",
+  "updatedText": "12/1 06:11"
 }
