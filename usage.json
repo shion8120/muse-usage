@@ -1,29 +1,29 @@
 {
-  "plan": "Free",
-  "weeklyUsedPercent": 1,
-  "weeklyRemainingPercent": 99,
-  "resetAt": "2026-12-08T04:19:00+09:00",
-  "resetText": "12/8 4:19",
   "additionalTokensLeft": "4.1B",
   "additionalUsedPercent": 17,
-  "codex": {
-    "plan": "plus",
-    "fiveHourUsedPercent": 33,
-    "fiveHourResetAt": "2026-12-01T06:17:37+09:00",
-    "fiveHourResetText": "12/1 6:17",
-    "weeklyUsedPercent": 21,
-    "weeklyResetAt": "2026-12-03T03:27:23+09:00",
-    "weeklyResetText": "12/3 3:27"
-  },
   "claude": {
-    "plan": "pro",
-    "fiveHourUsedPercent": 0,
     "fiveHourResetAt": null,
     "fiveHourResetText": "-",
-    "weeklyUsedPercent": 80,
-    "weeklyResetAt": "2026-12-03T19:59:59+09:00",
-    "weeklyResetText": "12/3 19:59"
+    "fiveHourUsedPercent": 0,
+    "plan": "pro",
+    "weeklyResetAt": "2026-12-03T20:00:00+09:00",
+    "weeklyResetText": "12/3 20:00",
+    "weeklyUsedPercent": 80
   },
-  "updatedAt": "2026-12-01 06:11",
-  "updatedText": "12/1 06:11"
+  "codex": {
+    "fiveHourResetAt": "2026-12-01T12:11:13+09:00",
+    "fiveHourResetText": "12/1 12:11",
+    "fiveHourUsedPercent": 0,
+    "plan": "plus",
+    "weeklyResetAt": "2026-12-03T03:27:24+09:00",
+    "weeklyResetText": "12/3 3:27",
+    "weeklyUsedPercent": 21
+  },
+  "plan": "Free",
+  "resetAt": "2026-12-08T04:19:00+09:00",
+  "resetText": "12/8 4:19",
+  "updatedAt": "2026-12-01 07:11",
+  "updatedText": "12/1 07:11",
+  "weeklyRemainingPercent": 99,
+  "weeklyUsedPercent": 1
 }
