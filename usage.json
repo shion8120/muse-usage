@@ -13,9 +13,9 @@
     "weeklyUsedPercent": 75
   },
   "codex": {
-    "fiveHourResetAt": "2026-12-01T00:02:34+09:00",
-    "fiveHourResetText": "12/1 0:02",
-    "fiveHourUsedPercent": 6,
+    "fiveHourResetAt": "2026-12-01T05:11:49+09:00",
+    "fiveHourResetText": "12/1 5:11",
+    "fiveHourUsedPercent": 0,
     "plan": "plus",
     "weeklyResetAt": "2026-12-03T03:27:24+09:00",
     "weeklyResetText": "12/3 3:27",
@@ -24,8 +24,8 @@
   "plan": "Free",
   "resetAt": "2026-12-01T04:18:00+09:00",
   "resetText": "12/1 4:18",
-  "updatedAt": "2026-11-30 23:12",
-  "updatedText": "11/30 23:12",
+  "updatedAt": "2026-12-01 00:12",
+  "updatedText": "12/1 00:12",
   "weeklyRemainingPercent": 0,
   "weeklyUsedPercent": 100
 }
