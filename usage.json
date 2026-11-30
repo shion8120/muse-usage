@@ -17,13 +17,13 @@
   },
   "claude": {
     "plan": "pro",
-    "fiveHourUsedPercent": 82,
-    "fiveHourResetAt": "2026-11-30T14:59:59+09:00",
-    "fiveHourResetText": "11/30 14:59",
+    "fiveHourUsedPercent": 0,
+    "fiveHourResetAt": null,
+    "fiveHourResetText": "-",
     "weeklyUsedPercent": 74,
     "weeklyResetAt": "2026-12-03T19:59:59+09:00",
     "weeklyResetText": "12/3 19:59"
   },
-  "updatedAt": "2026-11-30 14:11",
-  "updatedText": "11/30 14:11"
+  "updatedAt": "2026-11-30 15:11",
+  "updatedText": "11/30 15:11"
 }
