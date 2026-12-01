@@ -15,17 +15,17 @@
   "codex": {
     "fiveHourResetAt": "2026-12-01T12:24:09+09:00",
     "fiveHourResetText": "12/1 12:24",
-    "fiveHourUsedPercent": 0,
+    "fiveHourUsedPercent": 1,
     "plan": "plus",
     "weeklyResetAt": "2026-12-03T03:27:23+09:00",
     "weeklyResetText": "12/3 3:27",
-    "weeklyUsedPercent": 21
+    "weeklyUsedPercent": 22
   },
   "plan": "Free",
   "resetAt": "2026-12-08T04:19:00+09:00",
   "resetText": "12/8 4:19",
-  "updatedAt": "2026-12-01 09:12",
-  "updatedText": "12/1 09:12",
-  "weeklyRemainingPercent": 96,
-  "weeklyUsedPercent": 4
+  "updatedAt": "2026-12-01 10:11",
+  "updatedText": "12/1 10:11",
+  "weeklyRemainingPercent": 95,
+  "weeklyUsedPercent": 5
 }
