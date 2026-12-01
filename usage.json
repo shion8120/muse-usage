@@ -4,7 +4,7 @@
   "claude": {
     "fiveHourResetAt": "2026-12-01T15:00:00+09:00",
     "fiveHourResetText": "12/1 15:00",
-    "fiveHourUsedPercent": 8,
+    "fiveHourUsedPercent": 12,
     "plan": "pro",
     "weeklyResetAt": "2026-12-03T20:00:00+09:00",
     "weeklyResetText": "12/3 20:00",
@@ -13,17 +13,17 @@
   "codex": {
     "fiveHourResetAt": "2026-12-01T12:24:09+09:00",
     "fiveHourResetText": "12/1 12:24",
-    "fiveHourUsedPercent": 1,
+    "fiveHourUsedPercent": 3,
     "plan": "plus",
-    "weeklyResetAt": "2026-12-03T03:27:23+09:00",
+    "weeklyResetAt": "2026-12-03T03:27:24+09:00",
     "weeklyResetText": "12/3 3:27",
     "weeklyUsedPercent": 22
   },
   "plan": "Free",
   "resetAt": "2026-12-08T04:19:00+09:00",
   "resetText": "12/8 4:19",
-  "updatedAt": "2026-12-01 11:11",
-  "updatedText": "12/1 11:11",
-  "weeklyRemainingPercent": 90,
-  "weeklyUsedPercent": 10
+  "updatedAt": "2026-12-01 12:11",
+  "updatedText": "12/1 12:11",
+  "weeklyRemainingPercent": 87,
+  "weeklyUsedPercent": 13
 }
