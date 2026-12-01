@@ -7,11 +7,11 @@
   "additionalTokensLeft": "4.1B",
   "additionalUsedPercent": 17,
   "codex": {
-    "fiveHourResetAt": "2026-12-02T00:00:56+09:00",
-    "fiveHourResetText": "12/2 0:00",
-    "fiveHourUsedPercent": 19,
+    "fiveHourResetAt": "2026-12-02T05:11:15+09:00",
+    "fiveHourResetText": "12/2 5:11",
+    "fiveHourUsedPercent": 0,
     "plan": "plus",
-    "weeklyResetAt": "2026-12-03T03:27:23+09:00",
+    "weeklyResetAt": "2026-12-03T03:27:24+09:00",
     "weeklyResetText": "12/3 3:27",
     "weeklyUsedPercent": 25
   },
@@ -26,6 +26,6 @@
     "weeklyResetText": "12/3 20:00",
     "weeklyUsedPercent": 82
   },
-  "updatedAt": "2026-12-01 22:11",
-  "updatedText": "12/1 22:11"
+  "updatedAt": "2026-12-02 00:11",
+  "updatedText": "12/2 00:11"
 }
