@@ -21,9 +21,9 @@
     "fiveHourResetAt": null,
     "fiveHourResetText": "-",
     "weeklyUsedPercent": 82,
-    "weeklyResetAt": "2026-12-03T19:59:59+09:00",
-    "weeklyResetText": "12/3 19:59"
+    "weeklyResetAt": "2026-12-03T20:00:00+09:00",
+    "weeklyResetText": "12/3 20:00"
   },
-  "updatedAt": "2026-12-01 15:11",
-  "updatedText": "12/1 15:11"
+  "updatedAt": "2026-12-01 16:11",
+  "updatedText": "12/1 16:11"
 }
