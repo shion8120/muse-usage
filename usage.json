@@ -16,14 +16,14 @@
     "weeklyUsedPercent": 25
   },
   "claude": {
-    "fiveHourResetAt": "2026-12-02T05:20:00+09:00",
-    "fiveHourResetText": "12/2 5:20",
-    "fiveHourUsedPercent": 21,
+    "fiveHourResetAt": "2026-12-02T05:19:59+09:00",
+    "fiveHourResetText": "12/2 5:19",
+    "fiveHourUsedPercent": 22,
     "plan": "pro",
-    "weeklyResetAt": "2026-12-03T20:00:00+09:00",
-    "weeklyResetText": "12/3 20:00",
-    "weeklyUsedPercent": 87
+    "weeklyResetAt": "2026-12-03T19:59:59+09:00",
+    "weeklyResetText": "12/3 19:59",
+    "weeklyUsedPercent": 88
   },
-  "updatedAt": "2026-12-02 02:11",
-  "updatedText": "12/2 02:11"
+  "updatedAt": "2026-12-02 03:11",
+  "updatedText": "12/2 03:11"
 }
