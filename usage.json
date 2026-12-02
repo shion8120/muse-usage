@@ -17,15 +17,15 @@
     "fiveHourResetText": "12/3 8:35",
     "fiveHourUsedPercent": 1,
     "plan": "plus",
-    "weeklyResetAt": "2026-12-09T15:33:36+09:00",
+    "weeklyResetAt": "2026-12-09T15:33:35+09:00",
     "weeklyResetText": "12/9 15:33",
     "weeklyUsedPercent": 4
   },
   "plan": "Free",
   "resetAt": "2026-12-08T04:19:00+09:00",
   "resetText": "12/8 4:19",
-  "updatedAt": "2026-12-03 06:11",
-  "updatedText": "12/3 06:11",
+  "updatedAt": "2026-12-03 07:11",
+  "updatedText": "12/3 07:11",
   "weeklyRemainingPercent": 58,
   "weeklyUsedPercent": 42
 }
