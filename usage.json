@@ -1,7 +1,7 @@
 {
   "plan": "Free",
-  "weeklyUsedPercent": 65,
-  "weeklyRemainingPercent": 35,
+  "weeklyUsedPercent": 67,
+  "weeklyRemainingPercent": 33,
   "resetAt": "2026-12-08T04:19:00+09:00",
   "resetText": "12/8 4:19",
   "additionalTokensLeft": "4.1B",
@@ -26,6 +26,6 @@
     "stale": true,
     "staleSinceText": "12/3 15:11"
   },
-  "updatedAt": "2026-12-04 06:11",
-  "updatedText": "12/4 06:11"
+  "updatedAt": "2026-12-04 08:11",
+  "updatedText": "12/4 08:11"
 }
