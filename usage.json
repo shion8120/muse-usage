@@ -9,8 +9,8 @@
   "codex": {
     "plan": "plus",
     "fiveHourUsedPercent": 0,
-    "fiveHourResetAt": "2026-12-07T05:11:03+09:00",
-    "fiveHourResetText": "12/7 5:11",
+    "fiveHourResetAt": "2026-12-07T05:37:28+09:00",
+    "fiveHourResetText": "12/7 5:37",
     "weeklyUsedPercent": 11,
     "weeklyResetAt": "2026-12-10T17:42:49+09:00",
     "weeklyResetText": "12/10 17:42"
@@ -26,6 +26,6 @@
     "stale": true,
     "staleSinceText": "12/3 15:11"
   },
-  "updatedAt": "2026-12-07 00:11",
-  "updatedText": "12/7 00:11"
+  "updatedAt": "2026-12-07 01:11",
+  "updatedText": "12/7 01:11"
 }
