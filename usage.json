@@ -8,22 +8,22 @@
   "additionalUsedPercent": 17,
   "codex": {
     "plan": "plus",
-    "fiveHourUsedPercent": 2,
+    "fiveHourUsedPercent": 8,
     "fiveHourResetAt": "2026-12-07T23:02:56+09:00",
     "fiveHourResetText": "12/7 23:02",
-    "weeklyUsedPercent": 16,
+    "weeklyUsedPercent": 17,
     "weeklyResetAt": "2026-12-10T17:42:49+09:00",
     "weeklyResetText": "12/10 17:42"
   },
   "claude": {
     "plan": "pro",
-    "fiveHourUsedPercent": 0,
+    "fiveHourUsedPercent": 2,
     "fiveHourResetAt": "2026-12-07T22:40:00+09:00",
     "fiveHourResetText": "12/7 22:40",
     "weeklyUsedPercent": 18,
     "weeklyResetAt": "2026-12-10T20:00:00+09:00",
     "weeklyResetText": "12/10 20:00"
   },
-  "updatedAt": "2026-12-07 18:11",
-  "updatedText": "12/7 18:11"
+  "updatedAt": "2026-12-07 19:11",
+  "updatedText": "12/7 19:11"
 }
