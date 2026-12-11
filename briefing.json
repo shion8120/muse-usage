@@ -4,11 +4,7 @@
     "bring": [],
     "date": "2026-12-11",
     "dateText": "12/11(金)",
-    "deadlines": [
-      {
-        "title": "ソフトウェア工学 第11回課題 11:00〜23:59"
-      }
-    ],
+    "deadlines": [],
     "events": [
       {
         "time": "11:05-12:35",
@@ -20,7 +16,7 @@
       }
     ],
     "notes": [
-      "12/14 Cisco Duo初期設定期限"
+      "Cisco Duo初期設定 12/13まで"
     ]
   },
   "tomorrow": {
@@ -31,14 +27,14 @@
     "events": [
       {
         "time": "17:00-19:00",
-        "title": "飲み"
+        "title": "飲み（錦糸町）"
       }
     ],
     "notes": [
-      "12/14 Cisco Duo初期設定期限"
+      "Cisco Duo初期設定 12/13まで"
     ]
   },
-  "updatedAt": "2026-12-11T07:17:38+09:00",
-  "updatedText": "12/11 07:17",
+  "updatedAt": "2026-12-11T21:18:27+09:00",
+  "updatedText": "12/11 21:18",
   "version": 1
 }
