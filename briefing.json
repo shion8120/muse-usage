@@ -1,1 +1,46 @@
-{"alert": "", "today": {"bring": [], "date": "2026-12-12", "dateText": "12/12(土)", "deadlines": [], "events": [{"time": "17:00-19:00", "title": "飲み（錦糸町）"}], "notes": ["Cisco Duo初期設定 明日12/13まで"]}, "tomorrow": {"bring": [], "date": "2026-12-13", "dateText": "12/13(日)", "deadlines": [{"title": "Cisco Duo初期設定 本日まで"}, {"title": "電大学生アンバサダー応募 23:59まで"}], "events": [], "notes": ["証明書発行サービス緊急停止中（復旧未定）"]}, "updatedAt": "2026-12-12T21:18:28+09:00", "updatedText": "12/12 21:18", "version": 1}
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T07:18:07+09:00",
+  "updatedText": "12/13 07:18",
+  "alert": "",
+  "today": {
+    "date": "2026-12-13",
+    "dateText": "12/13(日)",
+    "bring": [],
+    "events": [],
+    "deadlines": [
+      {
+        "title": "Cisco Duo初期設定 今日まで"
+      },
+      {
+        "title": "電大学生アンバサダー応募 23:59まで"
+      }
+    ],
+    "notes": [
+      "12/15 就活イベント（渋谷）"
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-14",
+    "dateText": "12/14(月)",
+    "bring": [],
+    "events": [
+      {
+        "time": "15:30-17:00",
+        "title": "ネットワーク"
+      },
+      {
+        "time": "17:15-18:45",
+        "title": "ゼミ"
+      }
+    ],
+    "deadlines": [
+      {
+        "title": "Cisco Duo多要素認証 必須開始"
+      }
+    ],
+    "notes": [
+      "12/15 証明書発行全停止 9:00-17:00"
+    ]
+  }
+}
